@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Large Models & Datasets
+models/*.onnx
+models/*.pt
+models/*.pth
+training/dataset/
+
+# Runtime Logs & Generated Candidates
+evaluation/logs/*
+!evaluation/logs/.gitkeep
+openmv_firmware/candidates/*.py
+!openmv_firmware/candidates/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
