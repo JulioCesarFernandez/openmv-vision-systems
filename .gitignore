@@ -27,3 +27,8 @@ openmv_firmware/candidates/*.py
 Thumbs.db
 .vscode/
 .idea/
+
+# Node / Frontend
+node_modules/
+dist/
+!projects/interactive-vision-presentation/dist/
