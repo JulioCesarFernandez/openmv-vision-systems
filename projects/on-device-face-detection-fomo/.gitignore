@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+evaluation/logs/*.csv
+evaluation/logs/*.json
+evaluation/logs/*.jpg
+evaluation/logs/*.png
+openmv_firmware/candidates/*.py
+!openmv_firmware/candidates/.gitkeep
+training/dataset/
+config/models/*.onnx
+models/*.pt
+models/*smoke*.tflite

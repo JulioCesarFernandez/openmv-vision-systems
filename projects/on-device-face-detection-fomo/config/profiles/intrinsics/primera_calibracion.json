@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "created_at": "2026-11-17T18:09:17",
+  "mock": false,
+  "firmware": "4.0.1",
+  "camera_w": 240,
+  "camera_h": 320,
+  "rotate_mode": "ccw",
+  "sensor": {
+    "transpose": true,
+    "hmirror": false,
+    "vflip": true,
+    "framesize": "QVGA"
+  },
+  "pattern_cols": 9,
+  "pattern_rows": 6,
+  "square_size_cm": 2.5577,
+  "screen_w_mm": 345.0,
+  "screen_h_mm": 195.0,
+  "num_views": 15,
+  "camera_matrix": [
+    [
+      319.00745118211717,
+      0.0,
+      102.41143169424429
+    ],
+    [
+      0.0,
+      317.56742330573314,
+      170.0515990468923
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    -0.45738034799561944,
+    0.49574754502528656,
+    -0.007887185458871052,
+    -0.003548128726775604,
+    -0.3938784913091273
+  ],
+  "reprojection_rms_px": 0.5054,
+  "lens_corr_strength": 1.0,
+  "notes": ""
+}
